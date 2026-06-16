@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Darkyn </title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: black; 
+            color: white;  
+            font-family: "Roboto", sans-serif; 
+        }
+        #container {
+            width: 90%;
+            max-width: 1200px; 
+            margin: 0 auto; 
+            padding-top: 20px;
+        }
+
+        #menu {
+            display: flex;
+            justify-content: space-between; 
+            align-items: center;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #333;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 900;
+        }
+
+        nav {
+            display: flex;
+            gap: 2em; 
+        }
+
+        nav a {
+            color: white; 
+            text-decoration: none;
+            text-transform: uppercase;
+            font-size: 14px;
+        }
+
+        #hero {
+            display: flex;
+            justify-content: space-between; 
+            align-items: flex-start;
+            margin-top: 40px;
+        }
+
+        .wielki-napis {
+            font-size: 12vw; 
+            font-weight: 900;
+            line-height: 0.8;
+        }
+
+        .right {
+            margin-top: 100px; 
+        }
+
+        #opis {
+            text-align: center;
+            max-width: 400px;
+            margin: 0 auto;
+            color: #aaa;
+            margin-top: 20px;
+            line-height: 1.5;
+        }
+
+        #opis h2 {
+            color: white;
+            margin-top: 20px;
+            border-top: 2px solid orange;
+            padding-top: 10px;
+        }
+
+        #logos {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 60px;
+            padding: 20px 0;
+            border-top: 1px solid #333;
+            border-bottom: 1px solid #333;
+            color: #666;
+            font-weight: bold;
+        }
+        @media only screen and (max-width: 600px) {
+            
+            #menu {
+                flex-direction: column; 
+                gap: 15px;
+            }
+
+            #hero {
+                align-items: center; 
+                margin-top: 20px;
+            }
+
+            .wielki-napis {
+                font-size: 22vw; 
+            }
+
+            .right {
+                margin-top: 0; 
+            }
+
+            #logos {
+                flex-direction: column; 
+                align-items: center;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        
+        <section id="menu">
+            <div class="logo">DARKYN.</div>
+            <nav>
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Work</a>
+            </nav>
+        </section>
+
+        <section id="hero">
+            <div class="left wielki-napis">AIM</div>
+            <div class="right wielki-napis">SKY</div>
+        </section>
+
+        <section id="opis">
+            <p>We are a creative agency committed to delivering innovative solutions, from concept to execution, ensuring your brand's success and growth.</p>
+            <h2>WHERE INNOVATION MEETS DESIGN.</h2>
+        </section>
+
+        <section id="logos">
+            <div>Biosynthesia</div>
+            <div>BuildingBlocks</div>
+            <div>Alt+Shift</div>
+            <div>Clandestine</div>
+        </section>
+
+    </div>
+</body>
+</html>
